@@ -33,7 +33,7 @@ const projects: Project[] = [
     evidence: 'https://github.com/masonhare/StopGuardian#results'
   },
   {
-    id: 'sentinel', name: 'Project Sentinel', category: 'Senior design • Systems engineering',
+    id: 'sentinel', name: 'Project Sentinel', category: 'Network monitoring • Systems engineering',
     period: 'Aug 2026 – Present',
     description: 'A metadata-based Windows network monitoring application that helps users discover devices, learn their usual traffic patterns, and investigate changes in destinations, connection frequency, and traffic volumes. A local collector supports guest mode; a shared server enables account-based collaboration with IT.',
     image: '/images/sentinel.png', alt: 'Sentinel device discovery interface displayed with simulated network data',
